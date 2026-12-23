@@ -19,7 +19,7 @@
   document.documentElement.lang = l;
 })();
 </script>
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main"><span lang="el">Στο περιεχόμενο</span><span lang="en">Skip to content</span></a>
@@ -43,11 +43,35 @@
     <h1><span lang="el">Στόχος μας: <br>να πληρώνεστε <br>στην ώρα σας.</span><span lang="en">Our aim: <br>your invoices, <br>paid on time.</span></h1>
     <div class="lead">
       <p><span lang="el">Το Prompto διαβάζει τα ανεξόφλητα τιμολόγιά σας και ετοιμάζει ευγενικές υπενθυμίσεις στο όνομά σας. Εσείς εγκρίνετε κάθε μήνυμα πριν φύγει.</span><span lang="en">Prompto reads your unpaid invoices and prepares polite reminders in your name. You approve every message before it goes.</span></p>
-      <a class="go" href="#how"><span lang="el">Δείτε πώς δουλεύει</span><span lang="en">See how it works</span></a>
+      <a class="go" href="#demo"><span lang="el">Παίξτε το demo</span><span lang="en">Play the demo</span></a>
       <p class="status"><span lang="el">Υπό ανάπτυξη. Όλα τα στοιχεία εδώ είναι επινοημένα.</span><span lang="en">In development. Everything shown here is invented data.</span></p>
     </div>
   </section>
-  <div class="wrap shot-top"><img src="assets/today.webp" width="2560" height="1500" alt="" data-el="Η αρχική οθόνη του Prompto: επτά μηνύματα περιμένουν έγκριση." data-en="The first screen of Prompto: seven messages wait for approval."></div>
+  <section class="demo wrap" id="demo" aria-labelledby="demo-h" hidden>
+    <div class="demo-head">
+      <h2 id="demo-h"><span lang="el">Παίξτε και τις δύο πλευρές</span><span lang="en">Play both sides</span></h2>
+      <p><span lang="el">Στείλτε ως επιχείρηση. Μετά πιάστε το κινητό και πληρώστε ή απαντήστε ως πελάτης.</span><span lang="en">Send as the business. Then pick up the phone, and pay or reply as the customer.</span></p>
+    </div>
+    <div class="table">
+      <div class="desk" role="group" aria-labelledby="desk-h">
+        <div class="desk-top"><h3 id="desk-h"><span lang="el">Εσείς, στο Prompto</span><span lang="en">You, in Prompto</span></h3><button type="button" id="d-pause" aria-pressed="false"></button></div>
+        <div class="desk-sum">
+          <p><b id="d-day"></b><span id="d-when"></span></p>
+          <p><b id="d-sum"></b><span><span lang="el">οφείλει η Olympia Foods</span><span lang="en">owed by Olympia Foods</span></span></p>
+        </div>
+        <div class="dots" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i><i class="e"></i></div>
+        <div class="card" id="d-card"><p class="tone" id="d-tone"></p><p class="subject" id="d-subject"></p><p id="d-text"></p><p class="line"><span>INV-2026-0041</span><span id="d-line"></span></p></div>
+        <div class="desk-foot"><p id="d-say" role="status"></p><button type="button" id="d-main"></button></div>
+      </div>
+      <div class="hand" role="group" aria-labelledby="hand-h">
+        <h3 id="hand-h"><span lang="el">Ο πελάτης, στο κινητό του</span><span lang="en">The customer, on their phone</span></h3>
+        <div class="screen" id="d-screen" tabindex="0" role="region" aria-labelledby="hand-h"></div>
+        <div class="hand-foot"><button type="button" id="d-pay"><span lang="el">Πληρώνω</span><span lang="en">Pay</span></button><button type="button" id="d-reply"><span lang="el">Απαντώ</span><span lang="en">Reply</span></button></div>
+      </div>
+    </div>
+    <p class="status"><span lang="el">Προσομοίωση με επινοημένα στοιχεία: δεν στέλνεται τίποτα. Η πραγματική εφαρμογή και τα μηνύματά της είναι σήμερα στα αγγλικά.</span><span lang="en">A simulation with invented data: nothing is sent.</span></p>
+  </section>
+  <noscript><div class="wrap shot-top"><img src="assets/today.webp" width="2560" height="1500" alt="" data-el="Η αρχική οθόνη του Prompto: επτά μηνύματα περιμένουν έγκριση." data-en="The first screen of Prompto: seven messages wait for approval."></div></noscript>
 </div>
 
 <section class="how wrap" id="how">
@@ -129,14 +153,9 @@
   </div>
 </section>
 
-<section class="end">
-  <div class="wrap">
-    <h2><span lang="el">Αναζητούμε τις πρώτες επιχειρήσεις που θα το διαμορφώσουν μαζί μας.</span><span lang="en">We are looking for the first businesses to shape it with us.</span></h2>
-    <p><span lang="el">Αν τιμολογείτε άλλες επιχειρήσεις και κυνηγάτε πληρωμές με το χέρι, θέλουμε να ακούσουμε πώς το κάνετε σήμερα.</span><span lang="en">If you invoice other businesses and chase payments by hand, we want to hear how you do it today.</span></p>
-  </div>
-</section>
 </main>
 <footer class="wrap"><span>Prompto, 2026</span><span><span lang="el">Η σελίδα δεν χρησιμοποιεί cookies και δεν συλλέγει στοιχεία.</span><span lang="en">This page uses no cookies and collects nothing.</span></span></footer>
-<script src="page.js?v=2"></script>
+<script src="page.js?v=3"></script>
+<script src="demo.js?v=3"></script>
 </body>
 </html>

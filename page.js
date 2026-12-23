@@ -9,6 +9,7 @@
     document.title = titles[lang];
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === lang); });
     document.querySelectorAll('img[data-el]').forEach(function (i) { i.alt = i.dataset[lang]; });
+    document.dispatchEvent(new Event('prompto:lang'));
   }
   buttons.forEach(function (b) {
     b.addEventListener('click', function () {
