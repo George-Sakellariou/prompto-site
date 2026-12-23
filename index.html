@@ -19,7 +19,7 @@
   document.documentElement.lang = l;
 })();
 </script>
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main"><span lang="el">Στο περιεχόμενο</span><span lang="en">Skip to content</span></a>
@@ -43,35 +43,33 @@
     <h1><span lang="el">Στόχος μας: <br>να πληρώνεστε <br>στην ώρα σας.</span><span lang="en">Our aim: <br>your invoices, <br>paid on time.</span></h1>
     <div class="lead">
       <p><span lang="el">Το Prompto διαβάζει τα ανεξόφλητα τιμολόγιά σας και ετοιμάζει ευγενικές υπενθυμίσεις στο όνομά σας. Εσείς εγκρίνετε κάθε μήνυμα πριν φύγει.</span><span lang="en">Prompto reads your unpaid invoices and prepares polite reminders in your name. You approve every message before it goes.</span></p>
-      <a class="go" href="#demo"><span lang="el">Παίξτε το demo</span><span lang="en">Play the demo</span></a>
+      <a class="go" href="#tour"><span lang="el">Δείτε πώς δουλεύει</span><span lang="en">See how it works</span></a>
       <p class="status"><span lang="el">Υπό ανάπτυξη. Όλα τα στοιχεία εδώ είναι επινοημένα.</span><span lang="en">In development. Everything shown here is invented data.</span></p>
     </div>
   </section>
-  <section class="demo wrap" id="demo" aria-labelledby="demo-h" hidden>
-    <div class="demo-head">
-      <h2 id="demo-h"><span lang="el">Παίξτε και τις δύο πλευρές</span><span lang="en">Play both sides</span></h2>
-      <p><span lang="el">Στείλτε ως επιχείρηση. Μετά πιάστε το κινητό και πληρώστε ή απαντήστε ως πελάτης.</span><span lang="en">Send as the business. Then pick up the phone, and pay or reply as the customer.</span></p>
+  <section class="tour wrap" id="tour" aria-labelledby="tour-h">
+    <h2 id="tour-h"><span lang="el">Από το τιμολόγιο στην πληρωμή</span><span lang="en">From invoice to payment</span></h2>
+    <div class="window" role="img" aria-label="Οθόνες του Prompto / Screens of Prompto">
+      <div class="shot on" data-shot="invoices"><img src="assets/tour/invoices.webp" width="2560" height="1600" alt=""></div>
+      <div class="shot" data-shot="cases"><img src="assets/tour/cases.webp" width="2560" height="1600" alt=""></div>
+      <div class="shot" data-shot="message"><img src="assets/tour/message.webp" width="2560" height="1600" alt=""></div>
+      <div class="shot" data-shot="sent"><img src="assets/tour/sent.webp" width="2560" height="1600" alt=""></div>
+      <div class="shot" data-shot="paid"><img src="assets/tour/paid.webp" width="2560" height="1600" alt=""></div>
+      <div class="handset"><img src="assets/tour/pay.webp" width="780" height="2153" alt=""></div>
+      <svg class="pointer" viewBox="0 0 24 24"><path d="M5 2.5v17l4.6-4.2 2.9 6.6 3-1.3-2.9-6.5h6.2z" fill="#0a0a0a" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/></svg>
     </div>
-    <div class="table">
-      <div class="desk" role="group" aria-labelledby="desk-h">
-        <div class="desk-top"><h3 id="desk-h"><span lang="el">Εσείς, στο Prompto</span><span lang="en">You, in Prompto</span></h3><button type="button" id="d-pause" aria-pressed="false"></button></div>
-        <div class="desk-sum">
-          <p><b id="d-day"></b><span id="d-when"></span></p>
-          <p><b id="d-sum"></b><span><span lang="el">οφείλει η Olympia Foods</span><span lang="en">owed by Olympia Foods</span></span></p>
-        </div>
-        <div class="dots" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i><i class="d"></i><i class="e"></i></div>
-        <div class="card" id="d-card"><p class="tone" id="d-tone"></p><p class="subject" id="d-subject"></p><p id="d-text"></p><p class="line"><span>INV-2026-0041</span><span id="d-line"></span></p></div>
-        <div class="desk-foot"><p id="d-say" role="status"></p><button type="button" id="d-main"></button></div>
-      </div>
-      <div class="hand" role="group" aria-labelledby="hand-h">
-        <h3 id="hand-h"><span lang="el">Ο πελάτης, στο κινητό του</span><span lang="en">The customer, on their phone</span></h3>
-        <div class="screen" id="d-screen" tabindex="0" role="region" aria-labelledby="hand-h"></div>
-        <div class="hand-foot"><button type="button" id="d-pay"><span lang="el">Πληρώνω</span><span lang="en">Pay</span></button><button type="button" id="d-reply"><span lang="el">Απαντώ</span><span lang="en">Reply</span></button></div>
-      </div>
+    <ol class="steps">
+      <li><button type="button" aria-current="step"><i aria-hidden="true"><b></b></i><strong><span lang="el">Τι σας χρωστούν</span><span lang="en">What you are owed</span></strong><span class="say"><span lang="el">Όλα τα ανοιχτά τιμολόγια και πόσες μέρες έχουν αργήσει.</span><span lang="en">Every open invoice, and how many days late it is.</span></span></button></li>
+      <li><button type="button"><i aria-hidden="true"><b></b></i><strong><span lang="el">Τι θα σταλεί</span><span lang="en">What will be sent</span></strong><span class="say"><span lang="el">Ένα έτοιμο μήνυμα για κάθε πελάτη που είναι ώρα να ενημερωθεί.</span><span lang="en">A message ready for each customer whose reminder is due.</span></span></button></li>
+      <li><button type="button"><i aria-hidden="true"><b></b></i><strong><span lang="el">Η έγκρισή σας</span><span lang="en">Your approval</span></strong><span class="say"><span lang="el">Διαβάζετε το μήνυμα και το εγκρίνετε. Φεύγει ακριβώς όπως το είδατε.</span><span lang="en">You read the message and approve it. It goes out exactly as you saw it.</span></span></button></li>
+      <li><button type="button"><i aria-hidden="true"><b></b></i><strong><span lang="el">Τι βλέπει ο πελάτης</span><span lang="en">What the customer sees</span></strong><span class="say"><span lang="el">Το ποσό και τα στοιχεία της τράπεζάς σας. Τα χρήματα έρχονται κατευθείαν σε εσάς.</span><span lang="en">The amount and your bank details. The money comes straight to you.</span></span></button></li>
+      <li><button type="button"><i aria-hidden="true"><b></b></i><strong><span lang="el">Πληρώθηκε</span><span lang="en">Paid</span></strong><span class="say"><span lang="el">Μόλις φανεί στα βιβλία, η υπόθεση κλείνει και δεν ζητείται ξανά.</span><span lang="en">Once the books show it, the case closes and nobody is asked again.</span></span></button></li>
+    </ol>
+    <div class="tour-foot">
+      <p class="status"><span lang="el">Πραγματικές οθόνες της εφαρμογής, με επινοημένα στοιχεία. Η εφαρμογή είναι σήμερα στα αγγλικά.</span><span lang="en">Real screens of the app, with invented data.</span></p>
+      <button type="button" class="hold" hidden><span class="is-on"><span lang="el">Παύση</span><span lang="en">Pause</span></span><span class="is-off"><span lang="el">Συνέχεια</span><span lang="en">Resume</span></span></button>
     </div>
-    <p class="status"><span lang="el">Προσομοίωση με επινοημένα στοιχεία: δεν στέλνεται τίποτα. Η πραγματική εφαρμογή και τα μηνύματά της είναι σήμερα στα αγγλικά.</span><span lang="en">A simulation with invented data: nothing is sent.</span></p>
   </section>
-  <noscript><div class="wrap shot-top"><img src="assets/today.webp" width="2560" height="1500" alt="" data-el="Η αρχική οθόνη του Prompto: επτά μηνύματα περιμένουν έγκριση." data-en="The first screen of Prompto: seven messages wait for approval."></div></noscript>
 </div>
 
 <section class="how wrap" id="how">
@@ -94,24 +92,6 @@
     <div><h3><span lang="el">Στις ώρες του πελάτη</span><span lang="en">In the customer’s hours</span></h3><p><span lang="el">Τα μηνύματα φεύγουν μόνο εργάσιμες μέρες και ώρες, στη ζώνη ώρας του.</span><span lang="en">Messages leave only on working days and hours, in their time zone.</span></p></div>
     <div><h3><span lang="el">Ο τόνος που ταιριάζει</span><span lang="en">The tone that fits</span></h3><p><span lang="el">Παραπάνω βλέπετε το κανονικό σχέδιο. Για κάθε ομάδα πελατών διαλέγετε αυτό, ένα πιο ήπιο ή ένα πιο αυστηρό.</span><span lang="en">Above is the standard plan. For each group of customers you choose this one, a gentler one or a firmer one.</span></p></div>
   </div>
-</section>
-
-<section class="see wrap">
-  <article class="row">
-    <div class="txt">
-      <h2><span lang="el">Όσα περιμένουν εσάς, σε μία λίστα</span><span lang="en">What waits for you, in one list</span></h2>
-      <p><span lang="el">Μία υπόθεση για κάθε πελάτη που χρωστά, με το επόμενο βήμα της. Εγκρίνετε ένα μήνυμα ή όλα μαζί, και φεύγουν ακριβώς οι λέξεις που είδατε.</span><span lang="en">One case for each customer who owes you, with its next step. Approve one message or all of them, and exactly the words you saw go out.</span></p>
-      <p class="note" lang="el">Η εφαρμογή και τα μηνύματά της είναι σήμερα στα αγγλικά.</p>
-    </div>
-    <picture><source media="(max-width:40rem)" srcset="assets/cases-phone.webp" width="1000" height="716"><img src="assets/cases.webp" width="1916" height="716" loading="lazy" alt="" data-el="Η λίστα με τα μηνύματα που περιμένουν έγκριση." data-en="The list of messages waiting for approval."></picture>
-  </article>
-  <article class="row phone">
-    <div class="txt">
-      <h2><span lang="el">Ο πελάτης σας βλέπει τι χρωστά και πού να το πληρώσει</span><span lang="en">Your customer sees what they owe and where to pay it</span></h2>
-      <p><span lang="el">Κάθε υπενθύμιση οδηγεί σε μια σελίδα με τα ανοιχτά τιμολόγια και τα στοιχεία της τράπεζάς σας, χωρίς λογαριασμό. Τα χρήματα πηγαίνουν κατευθείαν σε εσάς· το Prompto δεν τα αγγίζει ποτέ.</span><span lang="en">Each reminder leads to a page with the open invoices and your bank details, with no account needed. The money goes straight to you; Prompto never touches it.</span></p>
-    </div>
-    <div class="frame"><img src="assets/pay.webp" width="1290" height="2395" loading="lazy" alt="" data-el="Η σελίδα πληρωμής όπως τη βλέπει ο πελάτης στο κινητό." data-en="The payment page as the customer sees it on a phone."></div>
-  </article>
 </section>
 
 <section class="rules">
@@ -155,7 +135,7 @@
 
 </main>
 <footer class="wrap"><span>Prompto, 2026</span><span><span lang="el">Η σελίδα δεν χρησιμοποιεί cookies και δεν συλλέγει στοιχεία.</span><span lang="en">This page uses no cookies and collects nothing.</span></span></footer>
-<script src="page.js?v=3"></script>
-<script src="demo.js?v=3"></script>
+<script src="page.js?v=4"></script>
+<script src="tour.js?v=4"></script>
 </body>
 </html>
