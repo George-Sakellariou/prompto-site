@@ -19,7 +19,7 @@
   document.documentElement.lang = l;
 })();
 </script>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main"><span lang="el">Στο περιεχόμενο</span><span lang="en">Skip to content</span></a>
@@ -43,44 +43,33 @@
     <h1><span lang="el">Στόχος μας: <br>να πληρώνεστε <br>στην ώρα σας.</span><span lang="en">Our aim: <br>your invoices, <br>paid on time.</span></h1>
     <div class="lead">
       <p><span lang="el">Το Prompto διαβάζει τα ανεξόφλητα τιμολόγιά σας και ετοιμάζει ευγενικές υπενθυμίσεις στο όνομά σας. Εσείς εγκρίνετε κάθε μήνυμα πριν φύγει.</span><span lang="en">Prompto reads your unpaid invoices and prepares polite reminders in your name. You approve every message before it goes.</span></p>
-      <a class="go" href="#try"><span lang="el">Δοκιμάστε ένα παράδειγμα</span><span lang="en">Try an example</span></a>
+      <a class="go" href="#how"><span lang="el">Δείτε πώς δουλεύει</span><span lang="en">See how it works</span></a>
       <p class="status"><span lang="el">Υπό ανάπτυξη. Όλα τα στοιχεία εδώ είναι επινοημένα.</span><span lang="en">In development. Everything shown here is invented data.</span></p>
     </div>
   </section>
   <div class="wrap shot-top"><img src="assets/today.webp" width="2560" height="1500" alt="" data-el="Η αρχική οθόνη του Prompto: επτά μηνύματα περιμένουν έγκριση." data-en="The first screen of Prompto: seven messages wait for approval."></div>
 </div>
 
-<section class="try wrap" id="try">
+<section class="how wrap" id="how">
   <div class="head">
-    <h2><span lang="el">Εγκρίνετε. Και μετά, το Prompto ξανακοιτάζει.</span><span lang="en">You approve. Then Prompto looks again.</span></h2>
-    <p><span lang="el">Από την έγκριση μέχρι την αποστολή μπορεί να αλλάξουν όλα. Διαλέξτε τι συνέβη στο μεταξύ και πατήστε έγκριση.</span><span lang="en">Between approval and sending, anything can change. Choose what happened in the meantime, then approve.</span></p>
+    <h2><span lang="el">Τι κάνει το Prompto με ένα τιμολόγιο</span><span lang="en">What Prompto does with an invoice</span></h2>
+    <p><span lang="el">Ανεβάζετε τα ανοιχτά τιμολόγιά σας. Το Prompto υπολογίζει τι οφείλει κάθε πελάτης, φτιάχνει ένα σχέδιο υπενθυμίσεων και ετοιμάζει κάθε μήνυμα στη μέρα του. Εσείς το εγκρίνετε, εκείνο ξαναδιαβάζει τα βιβλία και μετά το στέλνει.</span><span lang="en">You upload your open invoices. Prompto works out what each customer owes, makes a plan of reminders and prepares each message on its day. You approve it, Prompto reads the books again, and then sends it.</span></p>
   </div>
-  <div class="play">
-    <fieldset>
-      <legend><span lang="el">Στο μεταξύ…</span><span lang="en">Meanwhile…</span></legend>
-      <label><input type="radio" name="w" value="none" checked><span><span lang="el">δεν άλλαξε τίποτα</span><span lang="en">nothing changed</span></span></label>
-      <label><input type="radio" name="w" value="paid"><span><span lang="el">ο πελάτης πλήρωσε</span><span lang="en">the customer paid</span></span></label>
-      <label><input type="radio" name="w" value="reply"><span><span lang="el">ο πελάτης απάντησε</span><span lang="en">the customer replied</span></span></label>
-      <label><input type="radio" name="w" value="pause"><span><span lang="el">τα σταματήσατε όλα</span><span lang="en">you paused everything</span></span></label>
-    </fieldset>
-    <div class="mail">
-      <div class="mail-top"><strong>Olympia Foods S.A.</strong><span>€17,102.31</span></div>
-      <div class="mail-body" lang="en">
-        <p class="subject">Payment reminder: 2 invoices</p>
-        <p>Hello,</p>
-        <p>We have not yet received payment for the following invoices. If you have already paid, thank you, and please disregard this message.</p>
-        <ul><li>Invoice INV-2026-0023, due 24 September 2026: EUR 8,691.72</li><li>Invoice INV-2026-0022, due 26 October 2026: EUR 8,410.59</li></ul>
-        <p>If anything is unclear, or you think this is a mistake, simply reply to this message.</p>
-        <p>Kind regards,<br>Alpha Foods</p>
-      </div>
-      <div class="mail-foot">
-        <p id="out" role="status" aria-live="polite"></p>
-        <button type="button" id="ok"></button>
-      </div>
-    </div>
+  <div class="path">
+    <ol>
+      <li class="a"><div class="mark" aria-hidden="true"><i></i></div><p class="day"><b>−3</b> <span lang="el">μέρες πριν λήξει</span><span lang="en">days before it is due</span></p><h3><span lang="el">Φιλική ειδοποίηση</span><span lang="en">Friendly heads-up</span></h3><p><span lang="el">Το τιμολόγιο λήγει σύντομα.</span><span lang="en">The invoice is due soon.</span></p></li>
+      <li class="b"><div class="mark" aria-hidden="true"><i></i></div><p class="day"><b>+7</b> <span lang="el">μέρες μετά τη λήξη</span><span lang="en">days after it was due</span></p><h3><span lang="el">Πρώτη υπενθύμιση</span><span lang="en">First reminder</span></h3><p><span lang="el">Φιλικός τόνος. Μπορεί απλώς να ξεχάστηκε.</span><span lang="en">A friendly tone. It may simply have been forgotten.</span></p></li>
+      <li class="c"><div class="mark" aria-hidden="true"><i></i></div><p class="day"><b>+14</b> <span lang="el">μέρες μετά</span><span lang="en">days after</span></p><h3><span lang="el">Δεύτερη υπενθύμιση</span><span lang="en">Second reminder</span></h3><p><span lang="el">Ουδέτερος τόνος, με τα ίδια στοιχεία πληρωμής.</span><span lang="en">A neutral tone, with the same payment details.</span></p></li>
+      <li class="d"><div class="mark" aria-hidden="true"><i></i></div><p class="day"><b>+30</b> <span lang="el">μέρες μετά</span><span lang="en">days after</span></p><h3><span lang="el">Τρίτη υπενθύμιση</span><span lang="en">Third reminder</span></h3><p><span lang="el">Πιο σταθερός τόνος, πάντα ευγενικός.</span><span lang="en">A firmer tone, still polite.</span></p></li>
+      <li class="e"><div class="mark" aria-hidden="true"><i></i></div><p class="day"><b>+45</b> <span lang="el">μέρες μετά</span><span lang="en">days after</span></p><h3><span lang="el">Τελική υπενθύμιση</span><span lang="en">Final reminder</span></h3><p><span lang="el">Μετά από αυτήν το Prompto σταματά και ρωτά εσάς.</span><span lang="en">After this one, Prompto stops and asks you.</span></p></li>
+    </ol>
+    <p class="stop"><span lang="el"><b>Πλήρωσε;</b> Δεν του το ζητάμε ξανά. <b>Απάντησε;</b> Οι υπενθυμίσεις σταματούν μέχρι να το διαβάσει άνθρωπος.</span><span lang="en"><b>Paid?</b> We do not ask again. <b>Replied?</b> The reminders stop until a person has read it.</span></p>
   </div>
-  <noscript><p class="note">Το παράδειγμα χρειάζεται JavaScript. / The example needs JavaScript.</p></noscript>
-  <p class="note"><span lang="el">Παράδειγμα με επινοημένη επιχείρηση· εδώ δεν στέλνεται τίποτα. Η εφαρμογή και τα μηνύματά της είναι σήμερα στα αγγλικά.</span><span lang="en">An example with an invented business; nothing is sent from here.</span></p>
+  <div class="facts">
+    <div><h3><span lang="el">Ένα μήνυμα, όχι πολλά</span><span lang="en">One message, not many</span></h3><p><span lang="el">Τιμολόγια που έχουν υπενθύμιση τις ίδιες μέρες μπαίνουν μαζί. Κάθε πελάτης λαμβάνει το πολύ μία τη μέρα.</span><span lang="en">Invoices due a reminder around the same days go together. A customer gets one a day at most.</span></p></div>
+    <div><h3><span lang="el">Στις ώρες του πελάτη</span><span lang="en">In the customer’s hours</span></h3><p><span lang="el">Τα μηνύματα φεύγουν μόνο εργάσιμες μέρες και ώρες, στη ζώνη ώρας του.</span><span lang="en">Messages leave only on working days and hours, in their time zone.</span></p></div>
+    <div><h3><span lang="el">Ο τόνος που ταιριάζει</span><span lang="en">The tone that fits</span></h3><p><span lang="el">Παραπάνω βλέπετε το κανονικό σχέδιο. Για κάθε ομάδα πελατών διαλέγετε αυτό, ένα πιο ήπιο ή ένα πιο αυστηρό.</span><span lang="en">Above is the standard plan. For each group of customers you choose this one, a gentler one or a firmer one.</span></p></div>
+  </div>
 </section>
 
 <section class="see wrap">
@@ -88,6 +77,7 @@
     <div class="txt">
       <h2><span lang="el">Όσα περιμένουν εσάς, σε μία λίστα</span><span lang="en">What waits for you, in one list</span></h2>
       <p><span lang="el">Μία υπόθεση για κάθε πελάτη που χρωστά, με το επόμενο βήμα της. Εγκρίνετε ένα μήνυμα ή όλα μαζί, και φεύγουν ακριβώς οι λέξεις που είδατε.</span><span lang="en">One case for each customer who owes you, with its next step. Approve one message or all of them, and exactly the words you saw go out.</span></p>
+      <p class="note" lang="el">Η εφαρμογή και τα μηνύματά της είναι σήμερα στα αγγλικά.</p>
     </div>
     <picture><source media="(max-width:40rem)" srcset="assets/cases-phone.webp" width="1000" height="716"><img src="assets/cases.webp" width="1916" height="716" loading="lazy" alt="" data-el="Η λίστα με τα μηνύματα που περιμένουν έγκριση." data-en="The list of messages waiting for approval."></picture>
   </article>
@@ -147,6 +137,6 @@
 </section>
 </main>
 <footer class="wrap"><span>Prompto, 2026</span><span><span lang="el">Η σελίδα δεν χρησιμοποιεί cookies και δεν συλλέγει στοιχεία.</span><span lang="en">This page uses no cookies and collects nothing.</span></span></footer>
-<script src="page.js"></script>
+<script src="page.js?v=2"></script>
 </body>
 </html>

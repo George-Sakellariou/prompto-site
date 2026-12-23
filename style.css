@@ -48,32 +48,36 @@ button{font:inherit;cursor:pointer}
 .status{font-size:1rem;color:rgb(255 255 255/.82)}
 .shot-top img{border-radius:.9rem .9rem 0 0;box-shadow:0 0 0 1px rgb(255 255 255/.2)}
 
-/* The example */
-.try{padding-block:clamp(4.5rem,10vw,8.5rem)}
-.head{display:grid;gap:1rem;max-width:44rem;margin-bottom:2.75rem}
+/* The way of an invoice: the mark's stem and disc, one for each reminder */
+.how{padding-block:clamp(4.5rem,10vw,8.5rem)}
+.head{display:grid;gap:1.25rem;max-width:46rem;margin-bottom:3rem}
 .head p,.txt p{color:var(--soft);font-size:1.2rem}
-.play{display:grid;gap:2rem;grid-template-columns:minmax(0,19rem) minmax(0,1fr);align-items:start}
-fieldset{border:0;min-width:0;display:grid;gap:.6rem}
-legend{font-weight:600;margin-bottom:.8rem;padding:0}
-.play label{display:flex;align-items:center;gap:.75rem;border:1px solid var(--line);border-radius:.7rem;padding:.85rem 1rem;cursor:pointer}
-.play label:hover{border-color:#9a9a9a}
-.play label:has(:checked){border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
-.play label:has(:focus-visible){outline:3px solid #257de0;outline-offset:2px}
-.play input{accent-color:var(--ink);width:1.15rem;height:1.15rem;margin:0;outline:0;flex:none}
-.mail{border:1px solid var(--line);border-radius:1rem;overflow:hidden;box-shadow:0 24px 60px -32px rgb(0 0 0/.35)}
-.mail-top{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.1rem 1.5rem;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
-.mail-body{padding:1.4rem 1.5rem;display:grid;gap:.9rem;font-size:1rem;color:#3d3d3d;transition:color .4s}
-.mail-body .subject{font-weight:600;color:var(--ink);font-size:1.1rem}
-.mail-body ul{padding-left:1.1rem}
-.mail-foot{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;padding:1.1rem 1.5rem;background:var(--quiet);border-top:4px solid #d4d4d4;transition:border-color .4s;min-height:6.25rem}
-.mail-foot button{flex:none;background:var(--ink);color:#fff;border:0;border-radius:.6rem;font-weight:600;padding:.75rem 1.3rem;min-height:3rem}
-.mail-foot button:hover{background:#333}
-.mail-foot button[aria-disabled=true]{opacity:.45;cursor:progress}
-.mail[data-state=look] .mail-foot{border-image:linear-gradient(90deg,#257de0,#6a4ce2,#ee7fac,#f47230) 1}
-.mail[data-state=sent] .mail-foot{border-color:#0aac23}
-.mail[data-state=stopped] .mail-foot{border-color:#f47230}
-.mail[data-state=stopped] .mail-body,.mail[data-state=stopped] .subject{color:#737373}
-.note{margin-top:1.5rem;color:var(--soft);font-size:1rem}
+.path{background:#000;color:#fff;border-radius:1.5rem;padding:clamp(1.75rem,4vw,3.5rem);overflow:hidden}
+.path ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(1rem,2.2vw,2rem)}
+.path li{display:flex;flex-direction:column}
+.mark{height:15rem;display:flex;align-items:flex-end;border-bottom:1px solid rgb(255 255 255/.35);margin-bottom:1.5rem;margin-right:calc(-1*clamp(1rem,2.2vw,2rem))}
+.path li:last-child .mark{margin-right:0}
+.mark i{position:relative;width:.9rem;height:var(--h);background:#fff;border-radius:.45rem .45rem 0 0;transform-origin:bottom}
+.mark i::after{content:"";position:absolute;left:.55rem;top:-.1rem;width:3.4rem;height:3.4rem;border-radius:50%;background:var(--c)}
+.a{--h:34%;--c:#257de0}.b{--h:48%;--c:linear-gradient(135deg,#257de0,#6a4ce2)}.c{--h:64%;--c:linear-gradient(135deg,#6a4ce2,#ee7fac)}.d{--h:81%;--c:linear-gradient(135deg,#ee7fac,#f47230)}.e{--h:98%;--c:#f47230}
+.day{font-size:1rem;color:rgb(255 255 255/.78);line-height:1.4}
+.day b{display:block;color:#fff;font-weight:600;font-size:clamp(1.9rem,3vw,2.6rem);letter-spacing:-.03em;line-height:1.1;font-variant-numeric:tabular-nums}
+.path h3{margin:.9rem 0 .3rem}
+.path li>p:last-child{font-size:1rem;line-height:1.5;color:rgb(255 255 255/.78)}
+.stop{margin-top:2.5rem;font-size:1.2rem}
+.stop b{font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem clamp(1.5rem,4vw,3.5rem);margin-top:3rem}
+.facts p{color:var(--soft);margin-top:.35rem}
+html .txt .note{font-size:1rem}
+html[lang=en] .note[lang=el]{display:none}
+@media (prefers-reduced-motion:no-preference){
+  .path.ready .mark i{transform:scaleY(0)}
+  .path.ready .mark i::after{scale:0}
+  .path.ready.seen .mark i{transform:none;transition:transform .9s var(--ease)}
+  .path.ready.seen .mark i::after{scale:1;transition:scale .7s var(--ease) .45s}
+  .path.seen .b i,.path.seen .b i::after{transition-delay:.12s}.path.seen .c i,.path.seen .c i::after{transition-delay:.24s}
+  .path.seen .d i,.path.seen .d i::after{transition-delay:.36s}.path.seen .e i,.path.seen .e i::after{transition-delay:.48s}
+}
 
 /* The product */
 .see{display:grid;gap:clamp(4.5rem,9vw,8rem);padding-bottom:clamp(4.5rem,10vw,8.5rem)}
@@ -104,10 +108,14 @@ dd{color:#4d4d4d}
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 2rem;padding-block:1.75rem;color:var(--soft);font-size:1rem}
 
 @media (max-width:52rem){
-  .play,.phone,.cols,.rules dl div{grid-template-columns:minmax(0,1fr)}
+  .phone,.cols,.facts,.rules dl div{grid-template-columns:minmax(0,1fr)}
+  .path ol{grid-template-columns:minmax(0,1fr);gap:0}
+  .path li{display:grid;grid-template-columns:4.5rem minmax(0,1fr);column-gap:1.25rem;padding-bottom:2.25rem}
+  .path li>*{grid-column:2}
+  .path .mark{grid-column:1;grid-row:1/5;height:auto;min-height:7rem;margin:0;border:0;align-items:stretch}
+  .path .mark i{height:100%;border-radius:.45rem}
   .stage::after{background:linear-gradient(180deg,rgb(0 0 0/.35),rgb(0 0 0/.72) 45%,#000 85%)}
   .prisma i{scale:1.7}
-  .mail-foot{flex-direction:column;align-items:stretch}
   .frame{max-width:24rem}
   .shot-top{width:calc(100% - 1.25rem);margin-right:0;overflow:hidden}
   .shot-top img{width:46rem;max-width:none;border-radius:.9rem 0 0 0}
